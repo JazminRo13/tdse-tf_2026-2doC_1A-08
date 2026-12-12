@@ -18,8 +18,6 @@
 
 Es un dispositivo portátil para quien trabaja en un espacio confinado, como un tanque, una cisterna o un silo. Mide la temperatura y la presencia de gases combustibles o humo, detecta la inmovilidad prolongada de la persona, avisa en el lugar con LEDs y buzzer, y envía los datos por Bluetooth.
 
-Es un prototipo académico: no está certificado ni reemplaza a un equipo de protección.
-
 ## Funciones principales
 
 - Alarmas de temperatura alta o baja y de gas, con histéresis.
@@ -44,7 +42,7 @@ Aplicación *bare metal* en C, disparada por eventos, con un ejecutivo cíclico 
 | :-------- | :-------- |
 | [Memoria del trabajo](Memoria_Video_Codigo.md) | Informe completo |
 | [Propuesta](Propuesta.md) | Alcance, requisitos y casos de uso del trabajo |
-| [Informe de avance](Informe_de_Avance.md) | Entrega intermedia |
+| [Informe de avance](Informe_de_Avance.md) | Avance de entrega intermedia |
 | [Código](firmware) | Proyecto de STM32CubeIDE |
 | [Imagenes](Imagenes) | Figuras de la memoria |
 | [Diagramas de estado](Statecharts) | Archivos `.ysc` de itemis CREATE |
